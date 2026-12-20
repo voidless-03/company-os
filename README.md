@@ -53,10 +53,10 @@ Idea / Request → Chief of Staff (log on BOARD.md) → PM (spec + criteria)
 
 - **`plugin.json`** — Antigravity plugin manifest (`company-os`).
 - **`rules/AGENTS.md`** — Compact (< 3.5 KB) always-on router rule loaded across every chat and repo.
-- **`skills/` (19 on-demand skills):**
+- **`skills/` (21 on-demand skills):**
   - `company-pipeline` — Orchestrates end-to-end flows, cross-vertical standups, weekly reviews, and new-vertical onboarding.
   - `cheap-coder` — Delegates light coding tasks to `opencode` on OpenRouter while Antigravity reviews `git diff` + tests.
-  - `role-chief-of-staff`, `role-cto`, `role-pm`, `role-coder`, `role-qa`, `role-designer`, `role-researcher`, `role-marketer`, `role-social`, `role-sales`, `role-analytics`, `role-finance`, `role-accountant`, `role-legal`, `role-infra`, `role-ml`, `role-support`.
+  - `role-chief-of-staff`, `role-cto`, `role-pm`, `role-coder`, `role-qa`, `role-designer`, `role-researcher`, `role-marketer`, `role-social`, `role-copywriter`, `role-video-editor`, `role-sales`, `role-analytics`, `role-finance`, `role-accountant`, `role-legal`, `role-infra`, `role-ml`, `role-support`.
 - **`templates/org/` & `scripts/init-org.sh`** — Generic starter templates for your private local company brain (`~/.gemini/config/org/`).
 
 ## Installation
