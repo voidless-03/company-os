@@ -8,6 +8,7 @@
     "url": "https://hyphenholdings.co"
   },
   "homepage": "https://hyphenholdings.co",
+  "repository": "https://github.com/voidless-03/company-os",
   "suggestedPrompts": [
     "Run a cross-vertical board standup",
     "Run the full pipeline on a new feature spec",

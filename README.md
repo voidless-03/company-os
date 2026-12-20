@@ -63,7 +63,7 @@ Idea / Request → Chief of Staff (log on BOARD.md) → PM (spec + criteria)
 
 1. Clone this repository and link it into Antigravity's global plugins folder:
    ```bash
-   git clone https://github.com/<your-org>/company-os.git ~/dev/company-os
+   git clone https://github.com/voidless-03/company-os.git ~/dev/company-os
    mkdir -p ~/.gemini/config/plugins
    ln -s ~/dev/company-os ~/.gemini/config/plugins/company-os
    ```
