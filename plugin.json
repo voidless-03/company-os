@@ -2,7 +2,7 @@
   "name": "company-os",
   "displayName": "Company OS",
   "version": "1.0.0",
-  "description": "Unified multi-agent company operating system (CEO -> Chief of Staff, CTO, PM, Tiered Coders with cheap-coder, QA, Designer, Researcher, Marketer, Sales, Analytics, Finance, Legal, Infra, ML, Support) with shared org state across chats and projects.",
+  "description": "Unified multi-agent company operating system (CEO -> Chief of Staff, CTO, PM, Tiered Coders with cheap-coder, QA, Designer, Researcher, Marketer, Sales, Analytics, Finance Manager, Accountant, Legal, Infra, ML, Support) with shared org state across chats and projects.",
   "author": {
     "name": "Hyphen Holdings Inc.",
     "url": "https://hyphenholdings.co"

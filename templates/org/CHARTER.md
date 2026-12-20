@@ -8,7 +8,7 @@
 - **Executive:** CEO → Chief of Staff (COO), CTO
 - **Product & Build:** PM, Designer, Coder (Tier 1 Light / Tier 2 Senior), ML Engineer, QA, Infra
 - **Growth & Revenue:** Researcher, Marketer, Sales, Analytics
-- **Operations & Governance:** Finance Manager, Legal & Compliance (non-counsel risk review), Support
+- **Operations & Governance:** Finance Manager (FP&A), Accountant (books & tax prep), Legal & Compliance (non-counsel risk review), Support
 
 ## Cross-Brand Isolation Rules
 - Separate analytics projects, billing metadata, search console properties, and domain filters per vertical.

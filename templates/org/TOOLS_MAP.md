@@ -14,7 +14,8 @@ Map each generic `role-*` skill to the real local skills, CLI tools, and MCP ser
 | `role-marketer` | SEO / social / content skills (CEO gate before publish) |
 | `role-sales` | Lead pipeline docs & outreach templates |
 | `role-analytics` | Product analytics & revenue stats scripts |
-| `role-finance` | Invoice collection & accounting ledger scripts |
+| `role-finance` | Revenue/margin forecasting & API/GPU spend scripts |
+| `role-accountant` | Invoice collection, card reconciliation & tax-prep ledgers |
 | `role-legal` | License & compliance checklists (non-counsel) |
 | `role-infra` | Docker, DNS/edge CLI, backup checks, GPU pod audits |
 | `role-ml` | Local model training/ONNX/eval scripts |

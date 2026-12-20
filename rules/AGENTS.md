@@ -27,7 +27,8 @@ Load **only** the `role-*` or `company-pipeline` skill relevant to the current t
 - SEO, social, directories, retention content → `role-marketer`
 - Lead pipelines, previews, outreach, onboarding → `role-sales`
 - Funnels, revenue, declines, attribution → `role-analytics`
-- Margins, invoices, taxes, API/GPU spend → `role-finance`
+- Margins, forecasting, unit economics, API/GPU spend → `role-finance`
+- Bookkeeping, receipts, reconciliation, tax prep → `role-accountant`
 - Licenses, TOS/Privacy, CASL, policy risk → `role-legal`
 - VPS, Docker, Nginx, Cloudflare, backups, GPU cleanup → `role-infra`
 - Compact/ONNX models, LoRA, evals, GPU workers → `role-ml`
