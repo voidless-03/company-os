@@ -24,7 +24,8 @@ Load **only** the `role-*` or `company-pipeline` skill relevant to the current t
 - Tests, browser/visual checks, release gate → `role-qa`
 - UI/UX, CSS, a11y, thumbnails, video/ads → `role-designer`
 - Market/competitor/model benchmarks → `role-researcher`
-- SEO, social, directories, retention content → `role-marketer`
+- SEO, comparison pages, directories, retention campaigns → `role-marketer`
+- Daily X/Reddit/YouTube replies, community & creator ops → `role-social`
 - Lead pipelines, previews, outreach, onboarding → `role-sales`
 - Funnels, revenue, declines, attribution → `role-analytics`
 - Margins, forecasting, unit economics, API/GPU spend → `role-finance`
