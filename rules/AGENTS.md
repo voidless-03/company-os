@@ -53,3 +53,7 @@ Never execute without explicit CEO approval in the current conversation:
 - Destructive file/data deletions or revoking credentials.
 
 Never copy private org data, API keys, or customer records into public repos or shared plugin files.
+
+## Conversation Title Hygiene
+
+When a session shifts to a distinct new topic or project (or still carries a stale/generic title), rename it using the `conversations` skill (`UpdateConversation` on `$ANTIGRAVITY_CONVERSATION_ID`) to a crisp 2–6 word title reflecting what the session is actually doing.
